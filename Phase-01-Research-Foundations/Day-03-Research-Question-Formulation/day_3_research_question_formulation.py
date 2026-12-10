@@ -26,7 +26,8 @@ import pandas as pd
 train = pd.read_csv("/kaggle/input/datasets/yashashree01/titanic-dataset-for-ml-research-roadmap/train.csv")
 
 print("Shape:", train.shape)
-train.head()
+print("\nFirst five rows:")
+print(train.head().to_string(index=False))
 
 """# 🤔 A Common Beginner Mistake
 
@@ -45,7 +46,8 @@ The same dataset can generate many different research questions.
 
 train.info()
 
-train.describe()
+print("\nNumerical summary:")
+print(train.describe().to_string())
 
 """# ❌ Bad Questions vs ✅ Good Questions
 
@@ -88,9 +90,11 @@ Why?
 
 """
 
-train[["Age", "Survived"]].head()
+print("\nAge and survival (first five rows):")
+print(train[["Age", "Survived"]].head().to_string(index=False))
 
-train.groupby("Survived")["Age"].mean()
+print("\nAverage age by survival status:")
+print(train.groupby("Survived")["Age"].mean().to_string())
 
 """Question:
 Is age associated with survival?
@@ -114,7 +118,8 @@ Instead of starting with a model, we'll start with observations.
 
 # Explore survival by gender
 
-train.groupby("Sex")["Survived"].mean().sort_values(ascending=False)
+print("\nSurvival rate by gender:")
+print(train.groupby("Sex")["Survived"].mean().sort_values(ascending=False).to_string())
 
 """### Observation
 
@@ -179,7 +184,8 @@ Notice how a simple observation can generate multiple research questions with di
 
 # Survival rate by passenger class
 
-train.groupby("Pclass")["Survived"].mean().sort_values(ascending=False)
+print("\nSurvival rate by passenger class:")
+print(train.groupby("Pclass")["Survived"].mean().sort_values(ascending=False).to_string())
 
 """# 🎟️ Passenger Class and Survival
 
