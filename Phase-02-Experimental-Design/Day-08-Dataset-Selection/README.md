@@ -381,3 +381,11 @@ After assessing the data, we'll learn why a research experiment needs baseline m
 ---
 
 ⭐ Keep reading. Keep questioning. Keep researching.
+
+
+## Practical Implementation
+
+- [Python dataset assessment script](day_8_dataset_selection.py)
+- [Day 8 Jupyter / Kaggle notebook](Day-08-Dataset-Selection.ipynb)
+
+The notebook is provided for hands-on use in Kaggle. Its cells have not been executed or verified against the attached Kaggle dataset yet.
