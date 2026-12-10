@@ -22,7 +22,7 @@ import pandas as pd
 train = pd.read_csv("/kaggle/input/datasets/yashashree01/titanic-dataset-for-ml-research-roadmap/train.csv")
 
 print("Dataset Shape:", train.shape)
-train.head()
+print(train.head().to_string(index=False))
 
 """# 🤔 Why Do We Need Hypotheses?
 
@@ -41,7 +41,7 @@ Today, we'll use real Titanic data to do exactly that.
 
 """
 
-train.groupby("Sex")["Survived"].mean()
+print(train.groupby("Sex")["Survived"].mean().to_string())
 
 """# 🔮 From Observation to Hypothesis
 
@@ -73,7 +73,7 @@ Instead, they compare two competing statements.
 
 ### H₀ (Null Hypothesis)
 
-Passenger gender has no effect on survival probability.
+Male and female passengers have equal survival probabilities.
 
 ### H₁ (Alternative Hypothesis)
 
@@ -82,7 +82,7 @@ Passenger gender is associated with survival probability.
 The goal of research is to determine which statement is better supported by evidence.
 """
 
-gender_survival = train.groupby("Sex")["Survived"].mean()
+gender_survival = print(train.groupby("Sex")["Survived"].mean().to_string())
 
 print(gender_survival)
 
@@ -92,7 +92,7 @@ If survival rates differ substantially between males and females, this provides 
 
 However, observing a difference is not enough.
 
-Researchers need statistical tests to determine whether the difference is significant or could have occurred by chance.
+Researchers need statistical tests to determine whether the difference is significant or could have occurred by chance. Because the Titanic dataset is observational, an association found here does not by itself establish that gender caused the difference.
 
 This is why hypotheses are important—they prepare us for formal testing.
 
@@ -134,7 +134,7 @@ In research, hypotheses are often written using mathematical notation.
 
 Null Hypothesis:
 
-H₀: Gender has no effect on survival probability.
+H₀: Male and female passengers have equal survival probabilities.
 
 Mathematically:
 
@@ -191,7 +191,7 @@ Mathematical notation removes ambiguity and makes hypotheses precise, measurable
 
 # Survival rate by gender
 
-train.groupby("Sex")["Survived"].mean()
+print(train.groupby("Sex")["Survived"].mean().to_string())
 
 """Using the observed survival rates, we can formulate:
 
@@ -224,11 +224,11 @@ print("p_female =", round(p_female, 4))
 
 The survival probability for male passengers is:
 
-p_male = 0.1889
+The calculated male survival probability is shown in the output above.
 
 The survival probability for female passengers is:
 
-p_female = 0.7420
+The calculated female survival probability is shown in the output above.
 
 The difference is substantial.
 
@@ -258,7 +258,7 @@ Passenger gender is associated with survival probability.
 
 p_male = p_female
 
-Passenger gender has no effect on survival probability.
+Male and female passengers have equal survival probabilities.
 
 ### Alternative Hypothesis (H₁)
 
@@ -293,11 +293,11 @@ print("μ_not_survived =", round(mu_not_survived, 2))
 
 The average age of survivors is:
 
-μ_survived = 28.34
+The calculated mean age of survivors is shown in the output above.
 
 The average age of non-survivors is:
 
-μ_not_survived = 30.63
+The calculated mean age of non-survivors is shown in the output above.
 
 The two values are different.
 
@@ -327,7 +327,7 @@ Passenger age is associated with survival outcomes.
 
 μ_survived = μ_not_survived
 
-Passenger age has no effect on survival.
+The mean ages of survivors and non-survivors are equal.
 
 ### Alternative Hypothesis (H₁)
 
@@ -427,7 +427,7 @@ Look for patterns, differences, trends, or unusual behavior.
 
 ## Step 2 — Formulate a Research Question
 
-Ask what relationship or effect may exist.
+Ask what relationship or difference may exist.
 
 ↓
 
@@ -445,9 +445,9 @@ Convert the prediction into a clear, testable statement.
 
 ## Step 5 — Write H₀ and H₁
 
-H₀ represents no effect or no relationship.
+H₀ represents no difference or no relationship.
 
-H₁ represents an effect or relationship.
+H₁ represents a difference or relationship.
 
 ---
 
