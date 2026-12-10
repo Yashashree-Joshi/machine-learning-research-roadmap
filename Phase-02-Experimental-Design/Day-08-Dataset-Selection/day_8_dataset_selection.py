@@ -84,13 +84,13 @@ include input features, identifiers, and the target variable.
 """
 
 print("\nFirst five rows:")
-display(train.head())
+print(train.head().to_string(index=False))
 
 print("\nDataset information:")
 train.info()
 
 print("\nNumerical summary:")
-display(train.describe())
+print(train.describe().to_string())
 
 print("\nColumn names:")
 print(train.columns.tolist())
@@ -165,7 +165,7 @@ missing_summary = missing_summary.sort_values(
 )
 
 print("Missing-value summary:")
-display(missing_summary)
+print(missing_summary.to_string())
 
 # ============================================================
 # 7. Check duplicate records
@@ -208,7 +208,7 @@ target_distribution = pd.DataFrame({
 })
 
 print("Target class distribution:")
-display(target_distribution)
+print(target_distribution.to_string())
 
 # ============================================================
 # 9. Review possible identifiers and leakage columns
