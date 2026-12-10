@@ -71,11 +71,14 @@ train = pd.read_csv(
 
 print("Dataset Shape:", train.shape)
 
-train.head()
+print("\nFirst five rows:")
+print(train.head().to_string(index=False))
 
+print("\nDataset information:")
 train.info()
 
-train.describe()
+print("\nNumerical summary:")
+print(train.describe().to_string())
 
 """# 📊 Understanding the Dataset
 
@@ -152,7 +155,7 @@ The next step is to design an experiment that can test this hypothesis.
 
 # Check missing values
 
-train.isnull().sum().sort_values(ascending=False)
+print(train.isnull().sum().sort_values(ascending=False).to_string())
 
 """# ⚙️ Experiment Design
 
@@ -178,7 +181,7 @@ We will compare both models using:
 
 missing = train.isnull().sum().sort_values(ascending=False)
 
-missing[missing > 0]
+print(missing[missing > 0].to_string())
 
 """# 🔍 Interpreting the Evidence
 
