@@ -185,13 +185,7 @@ print(missing[missing > 0].to_string())
 
 """# 🔍 Interpreting the Evidence
 
-The missing-value analysis reveals three important observations:
-
-| Feature | Missing Values |
-|----------|---------------|
-| Cabin | 687 |
-| Age | 177 |
-| Embarked | 2 |
+The missing-value analysis above reports the missing-value counts for the loaded dataset. These counts may vary if a different dataset version is used.
 
 ---
 
