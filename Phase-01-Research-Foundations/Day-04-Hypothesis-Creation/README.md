@@ -212,19 +212,19 @@ Instead, they compare two competing statements.
 
 ## Null Hypothesis (H₀)
 
-The null hypothesis assumes that there is no effect or relationship.
+The null hypothesis assumes that there is no difference or relationship.
 
 ### Titanic Example
 
 ```text
-Passenger gender has no effect on survival probability.
+Male and female passengers have equal survival probabilities.
 ```
 
 ---
 
 ## Alternative Hypothesis (H₁)
 
-The alternative hypothesis assumes that an effect or relationship exists.
+The alternative hypothesis assumes that a difference or relationship exists.
 
 ### Titanic Example
 
@@ -277,7 +277,7 @@ Is passenger class associated with survival probability?
 ### Step 1 — Create H₀
 
 ```text
-Passenger class has no effect on survival probability.
+Survival probabilities are equal across passenger classes.
 ```
 
 ---
@@ -298,10 +298,12 @@ Research Question:
 Is passenger age associated with survival probability?
 ```
 
+**Important:** The Titanic dataset is observational. A statistical association between gender, age, or passenger class and survival does not by itself establish that any of these factors caused the observed outcome.
+
 ### H₀
 
 ```text
-Age has no effect on survival probability.
+The mean ages of survivors and non-survivors are equal.
 ```
 
 ### H₁
@@ -316,13 +318,11 @@ Passenger age is associated with survival probability.
 
 H₀ usually represents:
 
-- No effect
 - No difference
 - No relationship
 
 H₁ usually represents:
 
-- An effect exists
 - A difference exists
 - A relationship exists
 
