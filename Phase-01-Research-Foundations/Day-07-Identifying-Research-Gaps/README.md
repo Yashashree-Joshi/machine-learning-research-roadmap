@@ -8,9 +8,9 @@ The next question is:
 
 > **What is still missing?**
 
-A **research gap** is an unanswered question, limitation, inconsistency, or unexplored area within existing research that provides an opportunity for further investigation.
+A **research gap** is an unanswered question, limitation, inconsistency, or insufficiently explored area within existing research that may provide an opportunity for further investigation.
 
-Finding a research gap is one of the most important skills in research because meaningful research usually begins with identifying something that is not yet fully understood.
+Finding a research gap is an important research skill. A candidate gap must be supported by a careful review of existing work; it should not be assumed to exist simply because a researcher has not encountered a study on the topic.
 
 In this chapter, we'll learn how to move from:
 
@@ -335,13 +335,11 @@ Ask:
 
 Check what the authors themselves suggest investigating next.
 
-This is often one of the easiest places to find potential research directions.
+This can help reveal potential research directions, but authors' future-work suggestions may be broad, resource-dependent, or already addressed by later studies.
 
-But remember:
+> **A suggested future-work direction is a lead to investigate, not proof that a research gap still exists.**
 
-> **A suggested future work direction is a potential gap, not automatically a strong research gap.**
-
-It still needs to be evaluated for importance and feasibility.
+Check newer literature and evaluate the direction for evidence, importance, novelty, and feasibility.
 
 ---
 
@@ -349,7 +347,7 @@ It still needs to be evaluated for importance and feasibility.
 
 One paper rarely gives you the complete picture.
 
-Compare multiple studies.
+Compare multiple studies. When comparing their findings, account for differences in datasets, populations, data splits, metrics, and experimental settings. Results that appear contradictory may not be directly comparable unless these differences are considered.
 
 | Paper | Method | Dataset | Main Finding | Limitation |
 |---|---|---|---|---|
@@ -449,7 +447,9 @@ But looking across them reveals a pattern:
 
 This leads us to a potential research gap:
 
-> **The generalizability of diabetes prediction models across different datasets and populations remains insufficiently explored.**
+> **The generalizability of diabetes prediction models across different datasets and populations may warrant further investigation.**
+
+This is still only a candidate gap in the illustrative example. A real claim that the topic is insufficiently explored would require a documented search of actual literature, including newer studies that may already address it.
 
 ---
 
@@ -587,9 +587,10 @@ Identifying a potential research gap is only the first step. Before starting a p
 
 | Criteria | What to Check |
 |---|---|
-| Evidence | Is the gap supported by actual research papers? |
+| Evidence | Is the gap supported by actual research papers and a documented search process? |
 | Relevance | Does it address a meaningful problem? |
-| Novelty | Has it already been adequately explored? |
+| Novelty | Has it already been adequately explored, including in newer papers? |
+| Comparability | Are the studies being compared similar enough in datasets, populations, metrics, and experimental settings to support the claimed gap? |
 | Feasibility | Can it be investigated with available resources? |
 | Contribution | Could the research add something useful? |
 
@@ -655,7 +656,7 @@ By completing this challenge, you should have:
 
 ### 💡 Challenge Reminder
 
-Don't invent a gap just to complete the activity. Your gap should emerge from the evidence you find in actual research papers.
+Don't invent a gap just to complete the activity. Your gap should emerge from the evidence you find in actual research papers. Keep a record of the search terms, sources, and date searched so that your claim can be checked and updated as new research appears.
 
 ---
 
