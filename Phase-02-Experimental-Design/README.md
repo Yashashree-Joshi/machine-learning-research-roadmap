@@ -72,7 +72,7 @@ Topics include:
 
 Understand why experiments need a reference point and how to establish baseline methods for comparison.
 
-*Coming soon.*
+[Read Day 9 — Baseline Models](Day-09-Baseline-Models/README.md)
 
 ### Day 10 — Experimental Methodology
 
@@ -132,7 +132,9 @@ The result should be an experiment whose decisions can be explained and whose ev
 
 **Previous Phase:** [Phase 1 — Research Foundations](../Phase-01-Research-Foundations/Day-01-What-Is-ML-Research/README.md)
 
-**Current Chapter:** [Day 8 — Dataset Selection](Day-08-Dataset-Selection/README.md)
+**Previous Chapter:** [Day 8 — Dataset Selection](Day-08-Dataset-Selection/README.md)
+
+**Current Chapter:** [Day 9 — Baseline Models](Day-09-Baseline-Models/README.md)
 
 ---
 
