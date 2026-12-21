@@ -159,6 +159,8 @@ During this pass, read:
 * ✅ Figures and tables
 * ✅ Conclusion
 
+This first pass is a screening step: aim to understand the paper's topic, question, contribution, and relevance—not to verify every claim or reproduce its results.
+
 If the paper isn't relevant, you can stop here and move on to another paper.
 
 ---
@@ -180,9 +182,10 @@ At this stage:
 * Highlight important points.
 * Write down unfamiliar terms.
 * Note datasets, models, and evaluation metrics.
+* Check how the data was split and whether the comparison uses appropriate baseline models.
 * Don't worry if mathematical proofs seem difficult.
 
-Your goal is to understand **what the authors did and why they did it**.
+Your goal is to understand **what the authors did and why they did it**, including how the experiments were designed to support their claims.
 
 ---
 
@@ -194,7 +197,9 @@ Ask yourself:
 
 * 🤔 What assumptions did the authors make?
 * ⚠️ What are the limitations?
-* 📊 Are the experiments convincing?
+* 📊 Are the experiments convincing and reproducible from the information provided?
+* 🔄 Are the data splits, baselines, and evaluation metrics appropriate for the claims?
+* 💡 Do the results support the authors' conclusions, or are there alternative explanations?
 * 🔄 Could the methodology be improved?
 * 💭 Can this idea be applied to another problem?
 * 🚀 Does this inspire a new research idea?
@@ -268,6 +273,22 @@ Use this checklist every time you read a research paper.
 * [ ] Save your research notes.
 * [ ] Store the citation for future reference.
 * [ ] Decide whether to include the paper in your literature review.
+
+### Reusable Paper-Reading Notes
+
+Use this short template to record the main points from each paper:
+
+| Item | Notes |
+|---|---|
+| Paper title and citation | |
+| Research problem and contribution | |
+| Dataset and data split | |
+| Method and baseline models | |
+| Evaluation metrics and main results | |
+| Evidence supporting the claims | |
+| Limitations and assumptions | |
+| Reproducibility details | |
+| Questions or ideas for future research | |
 
 ---
 
@@ -361,8 +382,9 @@ Using the techniques learned in this chapter:
 * [ ] Complete the Research Paper Reading Checklist.
 * [ ] Identify the paper's research problem.
 * [ ] Summarize the proposed methodology in your own words.
-* [ ] Record the key findings.
-* [ ] Identify at least one limitation of the paper.
+* [ ] Record the dataset, data split, baseline models, evaluation metrics, and key findings.
+* [ ] Check whether the experimental evidence supports the paper's main claims.
+* [ ] Identify at least one limitation or reproducibility concern.
 * [ ] Write down one possible future research direction inspired by the paper.
 
 💡 **Bonus Challenge:** Read a second paper on the same topic and compare how the two approaches differ.
