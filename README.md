@@ -97,10 +97,15 @@ machine-learning-research-roadmap/
 
 └── Phase-02-Experimental-Design/
     ├── README.md
-    └── Day-08-Dataset-Selection/
+    ├── Day-08-Dataset-Selection/
+    │   ├── README.md
+    │   ├── day_8_dataset_selection.py
+    │   └── Day-08-Dataset-Selection.ipynb
+    │
+    └── Day-09-Baseline-Models/
         ├── README.md
-        ├── day_8_dataset_selection.py
-        └── Day-08-Dataset-Selection.ipynb
+        ├── day_9_baseline_models.py
+        └── Day-09-Baseline-Models.ipynb
 ```
 
 ---
@@ -141,10 +146,10 @@ The first chapter introduces the mindset shift from building machine learning pr
 - [Day 7 — Identifying Research Gaps](Phase-01-Research-Foundations/Day-07-Identifying-Research-Gaps/README.md)
 
 ### Phase 2 — Experimental Design
-**Status: In Progress — Day 8 completed**
+**Status: In Progress — Days 8–9 completed**
 
 - [Day 8 — Dataset Selection](Phase-02-Experimental-Design/Day-08-Dataset-Selection/README.md)
-- Day 9 — Baseline Models
+- [Day 9 — Baseline Models](Phase-02-Experimental-Design/Day-09-Baseline-Models/README.md)
 - Day 10 — Experimental Methodology
 - Day 11 — Reproducibility
 - Day 12 — Evaluation Metrics
