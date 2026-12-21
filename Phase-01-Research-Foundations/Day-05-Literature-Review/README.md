@@ -287,9 +287,11 @@ Use:
 Focus on papers that are:
 
 - Related to your topic
-- Recent when possible
-- Frequently cited
+- Recent when relevant to the research question
+- Frequently cited, where citation context is useful
 - Methodologically sound
+
+Citation count is only one signal of influence. Consider a paper's relevance, research design, evidence, publication venue, and limitations rather than treating a high citation count as proof of quality.
 
 ---
 
@@ -436,11 +438,9 @@ After reviewing several studies, we might discover:
 
 ### Possible Research Gap
 
-Many studies focus on improving accuracy.
+In this fictional example, suppose the reviewed papers focus mainly on improving accuracy and give less attention to model interpretability and explainability.
 
-Fewer studies investigate model interpretability and explainability.
-
-This observation could inspire a new research question.
+This possible gap could inspire a new research question, but it would need to be checked against actual papers before being presented as a finding about the research field.
 
 ---
 
@@ -638,7 +638,7 @@ A good literature review depends on understanding research papers.
 
 # 📓 Companion Kaggle Notebook
 
-A practical notebook version of this chapter will be available on Kaggle.
+A companion Kaggle notebook is linked below. Its availability and contents should be checked on Kaggle.
 
 🔗 Kaggle Notebook: [Kaggle Notebook — Day 5: Literature Review](https://www.kaggle.com/code/yashashree01/day-5-literature-review)
 
