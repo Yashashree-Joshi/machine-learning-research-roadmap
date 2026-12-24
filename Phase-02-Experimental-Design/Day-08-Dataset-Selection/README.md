@@ -376,7 +376,7 @@ After assessing the data, we'll learn why a research experiment needs baseline m
 
 **Previous:** [Day 7 — Identifying Research Gaps](../../Phase-01-Research-Foundations/Day-07-Identifying-Research-Gaps/README.md)
 
-**Next:** Day 9 — Baselines (coming soon)
+**Next:** [Day 9 — Baseline Models](../Day-09-Baseline-Models/README.md)
 
 ---
 
