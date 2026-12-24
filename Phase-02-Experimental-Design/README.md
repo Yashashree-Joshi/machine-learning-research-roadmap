@@ -76,9 +76,9 @@ Understand why experiments need a reference point and how to establish baseline 
 
 ### Day 10 — Experimental Methodology
 
-Plan the procedure used to investigate a research question, including comparisons, data splits, and experimental controls.
+Plan a fair, controlled procedure for investigating a research question, including variables, data splits, preprocessing, comparisons, and limitations.
 
-*Coming soon.*
+[Read Day 10 — Experimental Methodology](Day-10-Experimental-Methodology/README.md)
 
 ### Day 11 — Reproducibility
 
