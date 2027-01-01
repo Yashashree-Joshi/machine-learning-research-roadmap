@@ -58,13 +58,7 @@ Each step contributes to making an experiment understandable, fair, and scientif
 
 Learn how to identify and assess datasets before model development.
 
-Topics include:
-
-- Matching dataset characteristics to a research question.
-- Understanding samples, features, and target labels.
-- Inspecting data quality and class distribution.
-- Recognizing potential data leakage.
-- Considering dataset documentation, licensing, privacy, and ethics.
+Topics include matching dataset characteristics to a research question, understanding samples and labels, inspecting data quality, recognizing leakage, and considering documentation, licensing, privacy, and ethics.
 
 [Read Day 8 — Dataset Selection](Day-08-Dataset-Selection/README.md)
 
@@ -82,9 +76,9 @@ Plan a fair, controlled procedure for investigating a research question, includi
 
 ### Day 11 — Reproducibility
 
-Learn how to document and organize experiments so that the process and results can be checked and repeated.
+Learn to record data provenance, random seeds, software versions, experiment configuration, metrics, and saved artifacts so that a computational experiment can be inspected and rerun.
 
-*Coming soon.*
+[Read Day 11 — Reproducibility](Day-11-Reproducibility/README.md)
 
 ### Day 12 — Evaluation Metrics
 
@@ -132,9 +126,9 @@ The result should be an experiment whose decisions can be explained and whose ev
 
 **Previous Phase:** [Phase 1 — Research Foundations](../Phase-01-Research-Foundations/Day-01-What-Is-ML-Research/README.md)
 
-**Previous Chapter:** [Day 9 — Baseline Models](Day-09-Baseline-Models/README.md)
+**Previous Chapter:** [Day 10 — Experimental Methodology](Day-10-Experimental-Methodology/README.md)
 
-**Current Chapter:** [Day 10 — Experimental Methodology](Day-10-Experimental-Methodology/README.md)
+**Current Chapter:** [Day 11 — Reproducibility](Day-11-Reproducibility/README.md)
 
 ---
 
