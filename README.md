@@ -62,55 +62,26 @@ machine-learning-research-roadmap/
 ├── README.md
 ├── .gitignore
 │
-└── Phase-01-Research-Foundations/
-    │
-    ├── Day-01-What-Is-ML-Research/
-    │   ├── README.md
-    │   └── assets/
-    │
-    ├── Day-02-The-ML-Research-Workflow/
-    │   ├── README.md
-    │   ├── day_2_the_machine_learning_research_workflow.py
-    │   └── assets/
-    │
-    ├── Day-03-Research-Question-Formulation/
-    │   ├── README.md
-    │   ├── day_3_research_question_formulation.py
-    │   └── assets/
-    │
-    ├── Day-04-Hypothesis-Creation/
-    │   ├── README.md
-    │   ├── day_4_hypothesis_creation.py
-    │   └── assets/
-    │
-    ├── Day-05-Literature-Review/
-    │   ├── README.md
-    │   └── assets/
-    │
-    ├── Day-06-Reading-Research-Papers/
-    │   ├── README.md
-    │   └── Research-Lab-01/
-    │       └── README.md
-    │
-    └── Day-07-Identifying-Research-Gaps/
-        └── README.md
-
+├── Phase-01-Research-Foundations/
+│   ├── Day-01-What-Is-ML-Research/
+│   ├── Day-02-The-ML-Research-Workflow/
+│   ├── Day-03-Research-Question-Formulation/
+│   ├── Day-04-Hypothesis-Creation/
+│   ├── Day-05-Literature-Review/
+│   ├── Day-06-Reading-Research-Papers/
+│   └── Day-07-Identifying-Research-Gaps/
+│
 └── Phase-02-Experimental-Design/
     ├── README.md
     ├── Day-08-Dataset-Selection/
-    │   ├── README.md
-    │   ├── day_8_dataset_selection.py
-    │   └── Day-08-Dataset-Selection.ipynb
-    │
     ├── Day-09-Baseline-Models/
-    │   ├── README.md
-    │   ├── day_9_baseline_models.py
-    │   └── Day-09-Baseline-Models.ipynb
-    │
-    └── Day-10-Experimental-Methodology/
+    ├── Day-10-Experimental-Methodology/
+    └── Day-11-Reproducibility/
         ├── README.md
-        ├── day_10_experimental_methodology.py
-        └── Day-10-Experimental-Methodology.ipynb
+        ├── day_11_reproducibility.py
+        ├── Day-11-Reproducibility.ipynb
+        └── assets/
+            └── reproducibility-workflow.svg
 ```
 
 ---
@@ -133,7 +104,8 @@ By completing this roadmap, I aim to develop the ability to:
 ### Day 1 — What is Machine Learning Research?
 
 The first chapter introduces the mindset shift from building machine learning projects to conducting machine learning research.
-[Day 1 — What is Machine Learning Research?](https://github.com/Yashashree-Joshi/machine-learning-research-roadmap/tree/main/Phase-01-Research-Foundations/Day-01-What-Is-ML-Research)
+
+[Day 1 — What is Machine Learning Research?](Phase-01-Research-Foundations/Day-01-What-Is-ML-Research/README.md)
 
 ---
 
@@ -151,12 +123,12 @@ The first chapter introduces the mindset shift from building machine learning pr
 - [Day 7 — Identifying Research Gaps](Phase-01-Research-Foundations/Day-07-Identifying-Research-Gaps/README.md)
 
 ### Phase 2 — Experimental Design
-**Status: In Progress — Days 8–10 completed**
+**Status: In Progress — Days 8–11 completed**
 
 - [Day 8 — Dataset Selection](Phase-02-Experimental-Design/Day-08-Dataset-Selection/README.md)
 - [Day 9 — Baseline Models](Phase-02-Experimental-Design/Day-09-Baseline-Models/README.md)
 - [Day 10 — Experimental Methodology](Phase-02-Experimental-Design/Day-10-Experimental-Methodology/README.md)
-- Day 11 — Reproducibility
+- [Day 11 — Reproducibility](Phase-02-Experimental-Design/Day-11-Reproducibility/README.md)
 - Day 12 — Evaluation Metrics
 - Day 13 — Cross Validation
 - Day 14 — Statistical Testing
