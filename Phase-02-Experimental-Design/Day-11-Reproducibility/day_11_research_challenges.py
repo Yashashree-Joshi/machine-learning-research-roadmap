@@ -1,7 +1,8 @@
 """Day 11 extension: dataset fingerprint and predefined multi-seed study.
 
-Run from the repository root after placing Titanic train.csv at data/train.csv,
-or set TITANIC_CSV to its location. Outputs are written to artifacts/.
+Run from the repository root. The script checks the Kaggle dataset path,
+then data/train.csv and train.csv. Set TITANIC_CSV to override these locations.
+Outputs are written to artifacts/.
 """
 from __future__ import annotations
 
