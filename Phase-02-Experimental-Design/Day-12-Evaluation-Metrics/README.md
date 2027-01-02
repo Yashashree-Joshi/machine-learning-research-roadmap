@@ -306,7 +306,7 @@ Do not write numerical answers until you have executed the notebook or script.
 
 **Previous:** [Day 11 — Reproducibility](../Day-11-Reproducibility/README.md)
 
-**Next:** [Day 13 — Cross Validation](../Day-13-Cross-Validation/README.md) (coming soon)
+**Next:** Day 13 — Cross Validation (coming soon)
 
 ### Practical implementation
 
