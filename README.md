@@ -69,19 +69,34 @@ machine-learning-research-roadmap/
 │   ├── Day-04-Hypothesis-Creation/
 │   ├── Day-05-Literature-Review/
 │   ├── Day-06-Reading-Research-Papers/
+│   │   └── Research-Lab-01/
 │   └── Day-07-Identifying-Research-Gaps/
 │
 └── Phase-02-Experimental-Design/
     ├── README.md
     ├── Day-08-Dataset-Selection/
+    │   ├── README.md
+    │   ├── day_8_dataset_selection.py
+    │   └── Day-08-Dataset-Selection.ipynb
     ├── Day-09-Baseline-Models/
+    │   ├── README.md
+    │   ├── day_9_baseline_models.py
+    │   └── Day-09-Baseline-Models.ipynb
     ├── Day-10-Experimental-Methodology/
-    ├── Day-11-Reproducibility/\n    └── Day-12-Evaluation-Metrics/\n        ├── README.md\n        ├── day_12_evaluation_metrics.py\n        └── Day-12-Evaluation-Metrics.ipynb
+    │   ├── README.md
+    │   ├── day_10_experimental_methodology.py
+    │   └── Day-10-Experimental-Methodology.ipynb
+    ├── Day-11-Reproducibility/
+    │   ├── README.md
+    │   ├── day_11_reproducibility.py
+    │   ├── day_11_research_challenges.py
+    │   ├── Day-11-Reproducibility.ipynb
+    │   └── assets/
+    │       └── reproducibility-workflow.svg
+    └── Day-12-Evaluation-Metrics/
         ├── README.md
-        ├── day_11_reproducibility.py
-        ├── Day-11-Reproducibility.ipynb
-        └── assets/
-            └── reproducibility-workflow.svg
+        ├── day_12_evaluation_metrics.py
+        └── Day-12-Evaluation-Metrics.ipynb
 ```
 
 ---
