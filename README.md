@@ -143,7 +143,8 @@ The first chapter introduces the mindset shift from building machine learning pr
 - [Day 8 — Dataset Selection](Phase-02-Experimental-Design/Day-08-Dataset-Selection/README.md)
 - [Day 9 — Baseline Models](Phase-02-Experimental-Design/Day-09-Baseline-Models/README.md)
 - [Day 10 — Experimental Methodology](Phase-02-Experimental-Design/Day-10-Experimental-Methodology/README.md)
-- [Day 11 — Reproducibility](Phase-02-Experimental-Design/Day-11-Reproducibility/README.md)\n- [Day 12 — Evaluation Metrics](Phase-02-Experimental-Design/Day-12-Evaluation-Metrics/README.md)
+- [Day 11 — Reproducibility](Phase-02-Experimental-Design/Day-11-Reproducibility/README.md)
+- [Day 12 — Evaluation Metrics](Phase-02-Experimental-Design/Day-12-Evaluation-Metrics/README.md)
 - Day 13 — Cross Validation (coming soon)
 - Day 14 — Statistical Testing
 
