@@ -28,7 +28,15 @@ SEED = 42
 TEST_SIZE = 0.20
 TARGET = "Survived"
 CANDIDATE_FEATURES = ["Pclass", "Sex", "Age", "SibSp", "Parch", "Fare", "Embarked"]
-DATA_PATH = Path(os.environ.get("TITANIC_CSV", "data/train.csv"))
+if os.environ.get("TITANIC_CSV"):
+    DATA_PATH = Path(os.environ["TITANIC_CSV"])
+else:
+    candidate_paths = [
+        Path("/kaggle/input/datasets/yashashree01/titanic-dataset-for-ml-research-roadmap/train.csv"),
+        Path("data/train.csv"),
+        Path("train.csv"),
+    ]
+    DATA_PATH = next((path for path in candidate_paths if path.is_file()), candidate_paths[1])
 OUTPUT_DIR = Path("artifacts")
 
 
