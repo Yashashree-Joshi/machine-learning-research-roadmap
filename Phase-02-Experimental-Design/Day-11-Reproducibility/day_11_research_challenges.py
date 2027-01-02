@@ -22,7 +22,15 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-DATA_PATH = Path(os.environ.get("TITANIC_CSV", "data/train.csv"))
+if os.environ.get("TITANIC_CSV"):
+    DATA_PATH = Path(os.environ["TITANIC_CSV"])
+else:
+    candidate_paths = [
+        Path("/kaggle/input/datasets/yashashree01/titanic-dataset-for-ml-research-roadmap/train.csv"),
+        Path("data/train.csv"),
+        Path("train.csv"),
+    ]
+    DATA_PATH = next((path for path in candidate_paths if path.is_file()), candidate_paths[1])
 TARGET = "Survived"
 FEATURES = ["Pclass", "Sex", "Age", "SibSp", "Parch", "Fare", "Embarked"]
 SEEDS = [11, 23, 42, 57, 81]
