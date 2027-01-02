@@ -1,7 +1,7 @@
 """Day 11: Reproducibility — record a reproducible Titanic baseline run.
 
-Set TITANIC_CSV to the Titanic train.csv path, or place it at data/train.csv.
-The script saves a fitted pipeline and a JSON manifest under artifacts/.
+The script checks the Kaggle dataset path, then data/train.csv and train.csv.
+Set TITANIC_CSV to override these locations. Outputs are saved under artifacts/.
 """
 from __future__ import annotations
 
