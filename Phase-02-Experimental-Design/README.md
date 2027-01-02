@@ -82,9 +82,9 @@ Learn to record data provenance, random seeds, software versions, experiment con
 
 ### Day 12 — Evaluation Metrics
 
-Understand how to select metrics that reflect the task and research objective, and how to interpret them carefully.
+Learn to interpret classification errors, calculate threshold-dependent metrics, and evaluate probability rankings using ROC-AUC and average precision.
 
-*Coming soon.*
+[Read Day 12 — Evaluation Metrics](Day-12-Evaluation-Metrics/README.md)
 
 ### Day 13 — Cross Validation
 
@@ -126,9 +126,9 @@ The result should be an experiment whose decisions can be explained and whose ev
 
 **Previous Phase:** [Phase 1 — Research Foundations](../Phase-01-Research-Foundations/Day-01-What-Is-ML-Research/README.md)
 
-**Previous Chapter:** [Day 10 — Experimental Methodology](Day-10-Experimental-Methodology/README.md)
+**Previous Chapter:** [Day 11 — Reproducibility](Day-11-Reproducibility/README.md)
 
-**Current Chapter:** [Day 11 — Reproducibility](Day-11-Reproducibility/README.md)
+**Current Chapter:** [Day 12 — Evaluation Metrics](Day-12-Evaluation-Metrics/README.md)
 
 ---
 
