@@ -76,7 +76,7 @@ machine-learning-research-roadmap/
     ├── Day-08-Dataset-Selection/
     ├── Day-09-Baseline-Models/
     ├── Day-10-Experimental-Methodology/
-    └── Day-11-Reproducibility/
+    ├── Day-11-Reproducibility/\n    └── Day-12-Evaluation-Metrics/\n        ├── README.md\n        ├── day_12_evaluation_metrics.py\n        └── Day-12-Evaluation-Metrics.ipynb
         ├── README.md
         ├── day_11_reproducibility.py
         ├── Day-11-Reproducibility.ipynb
@@ -123,12 +123,12 @@ The first chapter introduces the mindset shift from building machine learning pr
 - [Day 7 — Identifying Research Gaps](Phase-01-Research-Foundations/Day-07-Identifying-Research-Gaps/README.md)
 
 ### Phase 2 — Experimental Design
-**Status: In Progress — Days 8–11 completed**
+**Status: In Progress — Days 8–12 completed**
 
 - [Day 8 — Dataset Selection](Phase-02-Experimental-Design/Day-08-Dataset-Selection/README.md)
 - [Day 9 — Baseline Models](Phase-02-Experimental-Design/Day-09-Baseline-Models/README.md)
 - [Day 10 — Experimental Methodology](Phase-02-Experimental-Design/Day-10-Experimental-Methodology/README.md)
-- [Day 11 — Reproducibility](Phase-02-Experimental-Design/Day-11-Reproducibility/README.md)
+- [Day 11 — Reproducibility](Phase-02-Experimental-Design/Day-11-Reproducibility/README.md)\n- [Day 12 — Evaluation Metrics](Phase-02-Experimental-Design/Day-12-Evaluation-Metrics/README.md)
 - Day 12 — Evaluation Metrics
 - Day 13 — Cross Validation
 - Day 14 — Statistical Testing
